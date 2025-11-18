@@ -1,13 +1,13 @@
 // Require images so webpack knows to include them
-const saitama1 = require('../public/saitama1.png');
-const saitama2 = require('../public/saitama2.png');
-const saitama3 = require('../public/saitama3.png');
+const Ultraman1 = require('../public/Ultraman1.png');
+const Ultraman2 = require('../public/Ultraman2.png');
+const Ultraman3 = require('../public/Ultraman3.png');
 
 // ===== IMAGE CAROUSEL JS =====
 const imageUrls = [
-  saitama1,
-  saitama2,
-  saitama3
+  Ultraman1,
+  Ultraman2,
+  Ultraman3
   // Add more image filenames here if needed
 ];
 
@@ -16,7 +16,7 @@ const heroImg = document.getElementById('hero-img');
 const carouselNav = document.getElementById('carousel-nav');
 
 // Fallback image if none load
-const fallbackImage = 'https://placehold.co/300x400/ff9a9e/white?text=Saitama';
+const fallbackImage = 'https://placehold.co/300x400/ff9a9e/white?text=Ultraman';
 
 if (imageUrls.length === 0) {
   heroImg.src = fallbackImage;
